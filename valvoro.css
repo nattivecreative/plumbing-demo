@@ -1,0 +1,616 @@
+/* Header */
+.header-ready.scroll-up .main-header,
+.header-ready.scroll-down .main-header {
+  background: rgba(0, 0, 0, 0.9) !important;
+}
+/* Elementor Button */
+.elementor-button .elementor-button-icon {
+  transform: rotate(-45deg);
+}
+
+/* Mega Menu*/
+.valvoro-mega-menu:hover * {
+  color: var(--e-global-color-white) !important;
+}
+.valvoro-mega-menu:hover img {
+  filter: brightness(0) invert(1);
+}
+.valvoro-mega-menu:hover {
+  background: var(--e-global-color-secondary) !important;
+  transition: all 0.3s ease-in-out;
+}
+/* Home Pricing Box */
+.pricing-box {
+  transition: all 0.3s ease-in-out;
+}
+.pricing-box:hover {
+  background: var(--e-global-color-secondary) !important;
+  transition: all 0.3s ease-in-out;
+}
+.pricing-box:hover * {
+  color: var(--e-global-color-white) !important;
+}
+.pricing-box:hover .elementor-icon-list-icon svg {
+  fill: var(--e-global-color-accent) !important;
+}
+.pricing-box:hover .elementor-button:hover {
+  background: var(--e-global-color-white) !important;
+}
+.pricing-box:hover .elementor-button:hover svg {
+  color: var(--e-global-color-black) !important;
+  fill: var(--e-global-color-black) !important;
+}
+.pricing-box:hover .elementor-button span {
+  color: var(--e-global-color-black) !important;
+}
+/* Accordion */
+.accordion .e-n-accordion-item-title-icon {
+  top: -4px;
+}
+/* Footer Newsletter Form */
+.newsletter-form {
+  position: relative;
+  display: flex;
+}
+.newsletter-form .news-email {
+  font-size: 16px;
+  line-height: 16px;
+  height: 61px;
+  padding: 10px 26px;
+  border-radius: 35px;
+  outline: 0;
+  width: 100%;
+  border: 1px solid transparent;
+  margin-right: 16px;
+}
+.newsletter-form .news-email::placeholder {
+  color: var(--e-global-color-text);
+}
+.newsletter-form .news-email:focus {
+  outline: none;
+  border: none;
+}
+.newsletter-form .news-btn {
+  height: 61px;
+  line-height: 61px;
+  font-size: 18px;
+  min-width: 212px;
+  padding: 0;
+  font-weight: 700;
+  text-align: center;
+  border-radius: 32.5px;
+  position: relative;
+  display: inline-block;
+  background-color: var(--e-global-color-accent);
+  color: var(--e-global-color-white);
+  border: none;
+  transition: all 0.6s ease-in-out;
+  padding-right: 30px;
+}
+.newsletter-form .news-btn i {
+  transform: rotate(-45deg);
+  background-color: var(--e-global-color-white);
+  color: var(--e-global-color-primary);
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 100px;
+  position: absolute;
+  right: 11px;
+  top: 11px;
+}
+.newsletter-form .news-btn:hover {
+  color: var(--e-global-color-white);
+  background-color: var(--e-global-color-primary);
+}
+.newsletter-form .news-btn:focus {
+  outline: none;
+  border: none;
+  color: var(--e-global-color-white);
+  background-color: var(--e-global-color-black);
+}
+.newsletter-form-outer .mc4wp-response {
+  position: absolute;
+}
+.newsletter-form-outer .mc4wp-response p,
+.newsletter-form-outer .mc4wp-response a {
+  font-size: 14px;
+  color: var(--e-global-color-text);
+  margin: 0 0 0;
+}
+/* schedule Online Form */
+
+.schedule-online-form .schedule-form-heading {
+  margin-bottom: 19px;
+  font-size: 26px;
+  line-height: 30px;
+  font-weight: 800;
+  color: var(--e-global-color-blue);
+}
+.schedule-online-form .schedule-form-sub-heading {
+  margin-bottom: 30px;
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 700;
+  color: var(--e-global-color-primary);
+}
+.schedule-online-form .form-group-custom {
+  margin-bottom: 26px;
+  width: 100%;
+}
+.schedule-online-form label {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 12px;
+  color: var(--e-global-color-black);
+}
+.schedule-online-form input {
+  width: 100%;
+  height: 61px;
+  border-radius: 30px;
+  border: 2px solid transparent;
+  padding: 0 25px;
+  font-size: 16px;
+  color: var(--e-global-color-black);
+}
+.schedule-online-form .custom-upload input {
+  padding: 0;
+  border-radius: 0;
+  border: 0;
+}
+
+.schedule-online-form .wpcf7-radio {
+  display: flex;
+  gap: 15px;
+}
+.schedule-online-form .wpcf7-list-item {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  margin: 0;
+}
+.schedule-online-form .wpcf7-list-item .wpcf7-list-item-label {
+  font-size: 16px;
+  color: var(--e-global-color-black);
+  font-weight: 500;
+}
+.schedule-online-form .wpcf7-list-item input {
+  width: 20px;
+  height: 20px;
+}
+.schedule-online-form .form-row-custom {
+  display: flex;
+  gap: 20px;
+}
+
+.schedule-online-form .form-group-custom .option-group .contact_method {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.schedule-online-form
+  .form-group-custom
+  .option-group
+  .contact_method
+  .wpcf7-list-item {
+  padding: 17px 26px;
+  border-radius: 30px;
+  background-color: var(--e-global-color-white);
+  border: 1px solid var(--e-global-color-white);
+  font-size: 16px;
+  font-weight: 700;
+  width: 288px;
+  text-align: center;
+  color: var(--e-global-color-black);
+  margin: 0;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
+.schedule-online-form
+  .form-group-custom
+  .option-group
+  .contact_method
+  .wpcf7-list-item
+  input {
+  height: 18px;
+  width: 18px;
+}
+.schedule-online-form .upload-info {
+  font-size: 14px;
+  margin-top: 12px;
+  color: var(--e-global-color-text);
+}
+.schedule-online-form .spacing-border {
+  margin-bottom: 38px;
+  border-bottom: 1px solid #d9e0ec;
+  padding-bottom: 38px;
+}
+
+.schedule-online-form .form-group-custom textarea {
+  height: 113px;
+  width: 100%;
+  padding: 17px 25px;
+  resize: none;
+  border-radius: 12px;
+  border: 2px solid transparent;
+  font-size: 16px;
+  color: var(--e-global-color-black);
+}
+.schedule-online-form .form-group-custom select {
+  color: var(--e-global-color-black);
+  font-size: 16px;
+  width: 100%;
+  height: 61px !important;
+  border-radius: 30px;
+  border: 2px solid transparent;
+}
+.schedule-online-form .form-group-custom select option {
+  color: var(--e-global-color-black);
+}
+.schedule-online-form .form-group-custom .form-control {
+  padding: 0 30px 0 25px;
+  -webkit-appearance: none;
+  background-repeat: no-repeat !important;
+  background-position: 97% 27px !important;
+  background-image: url(../img/dropdown_arrow.png) !important;
+}
+.schedule-online-form
+  .toggle-grid
+  span.wpcf7-form-control-wrap
+  .wpcf7-form-control {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  row-gap: 12px;
+  column-gap: 0;
+  width: 70%;
+}
+
+.schedule-online-form .toggle-grid .wpcf7-list-item label,
+.schedule-online-form .checkbox-group label {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.schedule-online-form .spacing-border {
+  margin-bottom: 38px;
+  border-bottom: 1px solid #d9e0ec;
+  padding-bottom: 38px;
+}
+.schedule-online-form .text-black {
+  color: var(--e-global-color-black);
+}
+.schedule-online-form .comitment-listing-outer {
+  display: flex;
+  gap: 40px;
+}
+.schedule-online-form .comitment-listing-outer ul li {
+  position: relative;
+  color: var(--e-global-color-black);
+  font-size: 14px;
+  line-height: 23px;
+  padding-left: 16px;
+  font-weight: 500;
+}
+.schedule-online-form .comitment-listing-outer ul li i {
+  position: absolute;
+  left: 0;
+  top: 9px;
+  font-size: 5px;
+}
+
+.schedule-online-form .wait-con {
+  display: flex;
+  background: var(--e-global-color-blue);
+  border-radius: 12px;
+  padding: 35px 50px;
+  display: flex;
+  color: var(--e-global-color-white);
+  gap: 30px;
+  margin-bottom: 43px;
+}
+
+.schedule-online-form .wait-con figure {
+  flex-shrink: 0 !important;
+}
+
+.schedule-online-form .wait-con .wait-con-bell-icon i {
+  font-size: 28px;
+  padding-top: 6px;
+}
+.schedule-online-form .wait-con .wait-con-primary-btn {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 26px;
+  background-color: var(--e-global-color-accent);
+  color: var(--e-global-color-white);
+  border-radius: 100px;
+  padding: 8px 26px 8px 10px;
+}
+.schedule-online-form .wait-con .wait-con-primary-btn i {
+  background-color: var(--e-global-color-white);
+  color: var(--e-global-color-primary);
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  border-radius: 100px;
+}
+.schedule-online-form .wait-con .wait-con-primary-btn:hover {
+  background-color: var(--e-global-color-white);
+  color: var(--e-global-color-primary);
+}
+.schedule-online-form .wait-con .wait-con-primary-btn:hover i {
+  background-color: var(--e-global-color-accent);
+  color: var(--e-global-color-white);
+}
+.schedule-online-form .wait-con h3 {
+  font-size: 26px;
+  line-height: 30px;
+  font-weight: 700;
+  color: var(--e-global-color-white);
+}
+.schedule-online-form .wait-con p {
+  font-size: 18px;
+  line-height: 23px;
+  font-weight: 400;
+  color: var(--e-global-color-white);
+}
+
+.schedule-online-form .schedule-form-submit-btn-outter {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 26px;
+  background-color: var(--e-global-color-accent);
+  color: var(--e-global-color-white);
+  border-radius: 100px;
+  position: relative;
+  justify-content: center;
+}
+.schedule-online-form .schedule-form-submit-btn-outter i {
+  background-color: var(--e-global-color-white);
+  color: var(--e-global-color-primary);
+  width: 52px;
+  height: 52px;
+  position: absolute;
+  right: 8px;
+  top: 6px;
+  border-radius: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform: rotate(-45deg);
+  font-size: 18px;
+}
+.schedule-online-form .schedule-form-submit-btn-outter:hover {
+  background-color: var(--e-global-color-secondary);
+  color: var(--e-global-color-primary);
+}
+
+.schedule-online-form input.wpcf7-submit {
+  width: 100%;
+  border: none;
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+  height: auto;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--e-global-color-white);
+  padding: 8px 10px 8px 26px;
+  height: 65px;
+}
+.contact-method label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.schedule-online-form .checkbox-group .wpcf7-list-item .wpcf7-list-item-label {
+  font-weight: 400;
+}
+
+/* home 03 Form */
+
+.home3-service-form {
+  display: flex;
+  align-items: center;
+  background: var(--e-global-color-white);
+  border-radius: 50px;
+  padding: 13px 13px;
+  width: 1124px;
+  box-shadow: 5px 0px 56px rgba(0, 0, 0, 5%);
+  position: relative;
+  z-index: 1;
+}
+.home3-service-form .wpcf7-not-valid-tip {
+  left: 0px;
+  top: 26px;
+}
+.home3-form-item {
+  padding: 0 32px;
+  border-right: 1px solid #d9e0ec;
+  width: 223px;
+}
+
+.home3-form-item.last-item {
+  border-right: none;
+}
+
+.home3-form-item i {
+  font-size: 12px;
+  color: var(--e-global-color-accent);
+  margin-right: 8px;
+}
+
+.home3-form-item.first-item {
+  width: 380px;
+}
+
+.home3-input-wrap label {
+  font-size: 14px;
+  line-height: 23px;
+  color: var(--e-global-color-text);
+  margin-bottom: 5px;
+  display: block;
+}
+
+.home3-input {
+  border: none;
+  padding: 0px;
+  font-size: 16px;
+  height: auto !important;
+  line-height: 23px;
+  font-weight: 700;
+  box-shadow: none;
+  color: var(--e-global-color-primary);
+}
+
+.home3-input:focus {
+  outline: none !important;
+  box-shadow: none !important;
+  border: none !important;
+  color: var(--e-global-color-primary);
+}
+.home3-input::placeholder {
+  color: var(--e-global-color-primary);
+  opacity: 1; /* Important for Firefox */
+}
+.home3-btn-wrap {
+  position: relative;
+  margin-left: 24px;
+}
+
+.home3-submit-btn {
+  min-width: 260px;
+  border: none;
+  height: 65px;
+  line-height: 65px;
+  font-weight: 700;
+  text-align: center;
+  border-radius: 32.5px;
+  position: relative;
+  display: inline-block;
+  background-color: var(--e-global-color-accent);
+  color: var(--e-global-color-white);
+  transition: all 0.6s ease-in-out;
+  padding-right: 30px;
+}
+
+.home3-submit-btn span {
+  position: absolute;
+  background-color: var(--e-global-color-white);
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 100px;
+  position: absolute;
+  right: 11px;
+  top: 11px;
+}
+
+.home3-submit-btn:hover {
+  background: var(--e-global-color-secondary);
+}
+
+.home3-banner-con p {
+  font-size: 20px;
+  line-height: 30px;
+  font-weight: 500;
+  margin-top: 15px;
+  margin-bottom: 50px;
+}
+
+.home3-submit-btn {
+  min-width: 260px;
+  border: none;
+  height: 64px;
+  line-height: 64px;
+  font-weight: 700;
+  text-align: center;
+  border-radius: 32.5px;
+  position: relative;
+  display: inline-block;
+  background-color: var(--e-global-color-accent);
+  color: var(--e-global-color-white);
+  transition: all 0.6s ease-in-out;
+  padding-right: 30px;
+}
+
+.home3-btn-wrap i {
+  background-color: var(--e-global-color-white);
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 100px;
+  position: absolute;
+  right: 11px;
+  top: 11px;
+  color: var(--e-global-color-primary);
+  transform: rotate(-45deg);
+}
+
+/* Base icon style */
+.contact-method label::before {
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  font-size: 14px;
+  display: inline-block;
+}
+
+/* Individual icons */
+.contact-method label:nth-child(1)::before {
+  content: "\f879"; /* phone-volume */
+}
+
+.contact-method label:nth-child(2)::before {
+  content: "\f27a"; /* message */
+}
+
+.contact-method label:nth-child(3)::before {
+  content: "\f0e0"; /* envelope */
+}
+
+/* Quote Form */
+.quote-form .fields {
+  grid-template-columns: repeat(2, 1fr);
+}
+/* Job Form */
+.job-form .message {
+  margin-bottom: 0;
+}
+.job-form .cv {
+  font-size: 16px;
+  margin-top: -5px;
+}
+.job-form .cv .wpcf7-not-valid-tip {
+  left: 0;
+}
+/* Privacy Page */
+.privacy-page ul,
+.privacy-page ol {
+  margin-bottom: 0;
+}
+.privacy-page p a,
+.privacy-page .elementor-heading-title a {
+  color: var(--e-global-color-text);
+  text-decoration: underline;
+}
+.privacy-page p a:hover,
+.privacy-page .elementor-heading-title a:hover {
+  color: var(--e-global-color-black);
+}
